@@ -1,0 +1,4 @@
+config:
+  azure-native:location: francecentral
+  ts-webapp-cosmos-mi:appSku: B1
+  ts-webapp-cosmos-mi:cosmosKind: GlobalDocumentDB

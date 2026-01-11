@@ -1,0 +1,3 @@
+name: ts-webapp-cosmos-mi
+runtime: nodejs
+description: WebApp + CosmosDB + multiple managed identities
