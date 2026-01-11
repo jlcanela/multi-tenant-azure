@@ -48,7 +48,7 @@ const sqlDb = new cosmosdb.SqlResourceSqlDatabase("db", {
     id: "db"
   },
   options: {
-    throughput: 400,
+    // throughput: 400,
     autoscaleSettings: {
         maxThroughput: 1000
     }
@@ -201,8 +201,8 @@ const appServicePlan = new web.AppServicePlan("appServicePlan", {
   resourceGroupName: rg.name,
   location,
   sku: {
-    name: cfg.get("appSku") || "B1",
-    tier: "Basic",
+    name: cfg.get("appSku") || "F1",
+    tier: "Free",
   },
 });
 
